@@ -1,16 +1,20 @@
-## Hi there 👋
+# Pushan Sanyal
 
-<!--
-**pushansanyal/pushansanyal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer focused on full-stack applications, AI and DevOps. I build and explore practical systems with Python, JavaScript, Java, Docker and Kubernetes.
 
-Here are some ideas to get you started:
+## Areas of focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Full stack:** React, Node.js, REST APIs and databases
+- **DevOps:** Docker, Kubernetes and CI/CD
+- **AI and software:** Python, Java and JavaScript
+- **Code security:** CodeQL and software supply-chain practices
+
+## Selected work
+
+- [DevOps with Docker](https://github.com/pushansanyal/devops-with-docker-fall-2026) — coursework and container exercises.
+- [CodeQL skills](https://github.com/pushansanyal/skills-introduction-to-codeql) — GitHub Skills exercises in code scanning.
+- [Secure repository supply chain](https://github.com/pushansanyal/skills-secure-repository-supply-chain) — GitHub Skills security exercises.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/pushan-sanyal/)
